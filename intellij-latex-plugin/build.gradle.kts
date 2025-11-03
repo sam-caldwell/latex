@@ -1,7 +1,7 @@
 import org.jetbrains.intellij.platform.gradle.TestFrameworkType
 
 plugins {
-  id("org.jetbrains.intellij.platform") version "2.10.2"
+  id("org.jetbrains.intellij.platform") version "2.10.4"
   // Align Kotlin with the 2024.2 platform to avoid runtime conflicts
   kotlin("jvm") version "2.0.21"
   jacoco
@@ -38,7 +38,7 @@ dependencies {
   testImplementation("io.mockk:mockk:1.13.12")
   testImplementation("junit:junit:4.13.2")
   testRuntimeOnly("org.junit.vintage:junit-vintage-engine:5.10.2")
-  testRuntimeOnly("org.jetbrains.kotlinx:kotlinx-coroutines-debug:1.7.3")
+  testRuntimeOnly("org.jetbrains.kotlinx:kotlinx-coroutines-debug:1.10.2")
 
   intellijPlatform {
     intellijIdeaCommunity("2024.2", useInstaller = false)
